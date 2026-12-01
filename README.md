@@ -1,5 +1,9 @@
 # The Useless Invention Pitch Tank
 
+[![make.fun](https://make.fun/badge/u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7.svg)](https://make.fun/bounty/u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7)
+[![Rank](https://make.fun/badge/u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7/funtoons/useless-invention-pitch-tank-v1/rank.svg)](https://make.fun/bounty/u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7)
+[![Reward](https://make.fun/badge/u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7/funtoons/useless-invention-pitch-tank-v1/reward.svg)](https://make.fun/bounty/u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7)
+
 One-line pitch (200 characters or fewer) selling a completely useless
 everyday invention, for the make.fun competition
 `u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7`.
